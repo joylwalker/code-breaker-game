@@ -1,0 +1,190 @@
+/* rem and em don't depend on html font-sizein media queries!
+Instead, 1rem  = 1em =16px */
+
+/***************************/
+/* BELOW 880px (Tablets) */
+/***************************/
+
+@media (max-width: 55em) {
+  html {
+    /* 8px / 16px */
+    font-size: 50%;
+  }
+
+  .right {
+    font-size: 1.8rem;
+  }
+
+  h1 {
+    font-size: 3rem;
+  }
+
+  .number {
+    width: 13rem;
+    padding: 2.4rem 0;
+  }
+
+  .between {
+    font-size: 1.2rem;
+  }
+
+  .again {
+    font-size: 1.6rem;
+    padding: 1.5rem 2rem;
+  }
+
+  .level-btn {
+    font-size: 1.2rem;
+    padding: 0 0.5rem;
+    height: 4rem;
+    align-items: center;
+  }
+
+  .menu-icon {
+    height: 3rem;
+    width: 3rem;
+  }
+
+  .message {
+    font-size: 1.6rem;
+    margin-bottom: 6rem;
+  }
+
+  .icon-feature {
+    height: 2.4rem;
+    width: 2.4rem;
+  }
+
+  .text-primary {
+    font-size: 1.8rem;
+  }
+
+  .text-secondary {
+    font-size: 1.6rem;
+  }
+
+  .modal {
+    padding: 5rem;
+  }
+
+  .modal h2 {
+    font-size: 1.2rem;
+    letter-spacing: 0.1rem;
+  }
+
+  .modal ol {
+    margin-bottom: 2rem;
+  }
+
+  .modal li {
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+
+  .modal p {
+    font-size: 0.9rem;
+    margin-bottom: 0.8rem;
+    opacity: 0.6;
+  }
+
+  .modal p:first-of-type {
+    font-size: 0.9rem;
+    letter-spacing: 0.1rem;
+  }
+
+  .modal p:last-of-type {
+    font-size: 0.9rem;
+    margin-top: 3rem;
+  }
+
+  .close-modal {
+    font-size: 3rem;
+  }
+}
+
+/***************************/
+/* BELOW 576px (Phones) */
+/***************************/
+@media (max-width: 36em) {
+  html {
+    /* 7px / 16px */
+    font-size: 43.75%;
+  }
+
+  .right {
+    font-size: 1.2rem;
+  }
+
+  h1 {
+    font-size: 2.4rem;
+  }
+
+  .number {
+    width: 12rem;
+    font-size: 4rem;
+  }
+
+  .between {
+    top: 7rem;
+    font-size: 0.9rem;
+  }
+
+  .again {
+    font-size: 1.4rem;
+    padding: 1rem 1.5rem;
+  }
+
+  .nav-levels {
+    gap: 1rem;
+  }
+
+  .guess {
+    font-size: 4rem;
+    width: 20rem;
+  }
+
+  .level-btn {
+    font-size: 1rem;
+    height: 3rem;
+  }
+
+  .menu-icon {
+    height: 2.8rem;
+    width: 2.8rem;
+  }
+
+  .message {
+    margin-bottom: 4rem;
+    font-size: 1.2rem;
+  }
+
+  .icon-feature {
+    height: 2rem;
+    width: 2rem;
+  }
+
+  .check {
+    font-size: 1.4rem;
+    padding: 1.5rem 1.5rem;
+  }
+
+  .modal h2 {
+    font-size: 1rem;
+    letter-spacing: 0.1rem;
+  }
+
+  .modal li {
+    font-size: 0.8rem;
+  }
+
+  .modal p {
+    font-size: 0.7rem;
+    margin-bottom: 0.4rem;
+    opacity: 0.6;
+  }
+
+  .modal p:last-of-type {
+    font-size: 0.7rem;
+    margin-top: 5rem;
+  }
+}

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="queries.css" />
+    <title>Code Breaker</title>
+  </head>
+  <body>
+    <header>
+      <h1>Code Breaker</h1>
+      <p class="between text--secondary">(Select a level to start)</p>
+      <button class="btn again">Again!</button>
+
+      <!-- 難易度選單 -->
+      <nav class="nav-levels">
+        <button class="btn level-btn level-btn--active" data-level="easy">
+          Easy
+        </button>
+        <button class="btn level-btn" data-level="normal">Normal</button>
+        <button class="btn level-btn" data-level="expert">Expert</button>
+
+        <!-- Menu 選單：遊戲規則 -->
+        <button class="btn btn-menu show-modal">
+          <ion-icon class="menu-icon" name="menu-outline"></ion-icon>
+        </button>
+      </nav>
+
+      <!-- 遊戲規則 modal windows -->
+      <div class="modal hidden">
+        <button class="close-modal">&times;</button>
+
+        <div class="modal-content">
+          <h2>MISSION BRIEFING - Classified Document</h2>
+
+          <ol>
+            <li>Select your mission tier: Easy, Normal, or Expert.</li>
+            <li>
+              A classified code will be generated within the displayed range.
+            </li>
+            <li>
+              Type in a number to start your decryption attempt, then hit Check
+              or press Enter.
+            </li>
+            <li>
+              The system will respond with tactical intel:<br />
+              – 📈 Too high → guess a lower value.<br />
+              – 📉 Too low → guess a higher value.
+            </li>
+            <li>You have limited attempts before the system locks down.</li>
+            <li>
+              Break the code before your score hits zero to complete the
+              operation.
+            </li>
+          </ol>
+
+          <p>Good luck, agent.</p>
+
+          <p>Status: Agent authorization confirmed. Proceed with caution.</p>
+          <p>(Press ESC to close this briefing)</p>
+        </div>
+      </div>
+      <div class="overlay hidden"></div>
+
+      <div class="number">?</div>
+    </header>
+
+    <main>
+      <section class="left">
+        <input type="number" class="guess" />
+        <button class="btn check">Check!</button>
+      </section>
+      <section class="right">
+        <p class="message text--secondary">Awaiting code input...</p>
+        <p class="label-score text--secondary">
+          <ion-icon
+            class="icon-feature"
+            name="game-controller-outline"
+          ></ion-icon>
+          Score: <span class="score text--primary">20</span>
+        </p>
+        <p class="label-highscore text--secondary">
+          <ion-icon class="icon-feature" name="trophy-outline"></ion-icon>
+          Highscore: <span class="highscore text--primary">0</span>
+        </p>
+      </section>
+    </main>
+    <script src="script.js"></script>
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+  </body>
+</html>
